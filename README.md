@@ -23,35 +23,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-- **[MongoDB Atlas Backup & Recovery](https://mongodb.com)**  
-  Fully managed cloud backup service for MongoDB providing continuous incremental snapshots, point-in-time recovery, and cross-region snapshot distribution.
-
-- **[Veeam Data Platform](https://veeam.com)**  
-  Enterprise backup, disaster recovery, and ransomware protection platform supporting application-consistent backups for PostgreSQL, MySQL, SQL Server, Oracle, and MongoDB.
-
-- **[Rubrik Security Cloud](https://rubrik.com)**  
-  Zero-trust data security and backup platform offering automated policy-driven protection, immutable backups, and rapid recovery for enterprise and cloud databases.
-
-- **[Cohesity DataProtect](https://cohesity.com)**  
-  AI-powered enterprise data protection and backup-as-a-service platform with instant mass restore capabilities for hybrid and multi-cloud database workloads.
-
-- **[Commvault Cloud](https://commvault.com)**  
-  Unified cyber resilience and enterprise backup solution covering relational, NoSQL, and cloud-native databases with granular recovery and air-gapped storage.
-
-- **[AWS Backup](https://amazon.com)**  
-  Fully managed, policy-based backup service that centralizes and automates data protection across Amazon RDS, Aurora, DynamoDB, DocumentDB, and EC2 databases.
-
-- **[HYCU](https://hycu.com)**  
-  Multi-cloud and SaaS data protection platform delivering application-aware, agentless database backup and disaster recovery across AWS, Azure, Google Cloud, and on-premises environments.
-
-- **[Clumio](https://clumio.com)**  
-  Air-gapped, cloud-native backup-as-a-service built on AWS for protecting Amazon RDS, DynamoDB, and S3 data lakes with ransomware immutability.
-
-- **[Acronis Cyber Protect](https://acronis.com)**  
-  Integrated cyber protection and backup platform combining automated database snapshots, disaster recovery orchestration, and anti-malware defense.
-
-- **[ScaleGrid](https://scalegrid.io)**  
-  Database-as-a-Service (DBaaS) platform providing automated scheduled backups, point-in-time recovery, and custom backup retention for PostgreSQL, MySQL, MongoDB, and Redis.
+| Product | Description | Starting Price | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[AWS Backup](https://amazon.com)** | Fully managed, policy-based backup service that centralizes and automates data protection across Amazon RDS, Aurora, DynamoDB, DocumentDB, and EC2 databases. | **$0.05/GB-month** (EBS/EFS/S3 warm); **$0.095/GB-month** (RDS); **$0.10/GB-month** (DynamoDB) | **20 GB** free backup storage for RDS/Aurora (up to DB size) & **5 GB/month** EFS (12 months) via AWS Free Tier | **~$128.7B** annual AWS revenue (FY2025) |
+| **[MongoDB Atlas Backup & Recovery](https://mongodb.com)** | Fully managed cloud backup service for MongoDB providing continuous incremental snapshots, point-in-time recovery, and cross-region snapshot distribution. | **$0.10/day** (up to **$3/month** cap) for M0 backup add-on; **$8/month** (Flex tier); **$57/month** (M10 Dedicated) | **M0 Free Forever:** 512 MB storage, 100 ops/sec, 500 connections, 10 GB/7-day transfer (manual `mongodump` only) | **~$2.46B** annual revenue (FY2026) / **~$21B** market cap |
+| **[Veeam Data Platform](https://veeam.com)** | Enterprise backup, disaster recovery, and ransomware protection platform supporting application-consistent backups for PostgreSQL, MySQL, SQL Server, Oracle, and MongoDB. | **~$95/workload/year** (Essentials tier, sold in packs of 5) | **30-day** full-featured free trial; **Free Community Edition** forever up to **10 workloads** | **>$2B** ARR / **$15B** valuation |
+| **[Cohesity DataProtect](https://cohesity.com)** | AI-powered enterprise data protection and backup-as-a-service platform with instant mass restore capabilities for hybrid and multi-cloud database workloads. | **$200–$500+/TB/year** (DPaaS); **$29,000/year** (10 BETB AWS Marketplace package) | **30-day** free trial for cloud-managed DataProtect as a Service | **~$1.5B** ARR (~$1.7B–$2.0B pro forma) / **~$7B–$8B** valuation |
+| **[Rubrik Security Cloud](https://rubrik.com)** | Zero-trust data security and backup platform offering automated policy-driven protection, immutable backups, and rapid recovery for enterprise and cloud databases. | **~$130/usable BETB/month** (Foundation list); **$50,000–$68,000/year** typical entry contract | **30-day** free trial (Salesforce AppExchange) or guided PoC for core enterprise platform | **~$1.32B** annual revenue (FY2026) / **~$22B–$25B** market cap |
+| **[Commvault Cloud](https://commvault.com)** | Unified cyber resilience and enterprise backup solution covering relational, NoSQL, and cloud-native databases with granular recovery and air-gapped storage. | **$58.50/TB/month** (File & Object); **$70–$90/TB/month** (Database backup) | **30-day** full-featured free trial (no credit card required) | **~$1.18B** annual revenue (FY2026) / **~$6.6B–$7.5B** market cap |
+| **[Acronis Cyber Protect](https://acronis.com)** | Integrated cyber protection and backup platform combining automated database snapshots, disaster recovery orchestration, and anti-malware defense. | **$85/year** (base business tier); consumption-based via partners for Cloud | **30-day** full-featured free trial | **~$420M–$560M** est. annual revenue / **>$3.5B** valuation |
+| **[HYCU](https://hycu.com)** | Multi-cloud and SaaS data protection platform delivering application-aware, agentless database backup and disaster recovery across AWS, Azure, Google Cloud, and on-premises environments. | **$174.20/month** (25 VMs, ~$6.97/VM/month); **$5,000/year** (Starter Bundle, <100 employees) | **14-day** free trial (software fee waived; cloud infrastructure costs apply) | **~$45M–$60M** est. ARR / **~$250M–$500M** est. valuation |
+| **[Clumio](https://clumio.com)** | Air-gapped, cloud-native backup-as-a-service built on AWS for protecting Amazon RDS, DynamoDB, and S3 data lakes with ransomware immutability. | **$0.010–$0.045/GiB-month** (EC2/EBS/RDS/DynamoDB); **$0.025/GiB-month** (S3 Standard) | **30-day** free trial via AWS Marketplace (or up to designated usage credit limit) | Double-digit millions ARR / Acquired by Commvault for **$47M** |
+| **[ScaleGrid](https://scalegrid.io)** | Database-as-a-Service (DBaaS) platform providing automated scheduled backups, point-in-time recovery, and custom backup retention for PostgreSQL, MySQL, MongoDB, and Redis. | **$6/month** (BYOC Nano); **$10–$23/month** (Dedicated Hosting) | **7-day** free trial (no credit card required) | **~$2.2M** est. annual revenue |
 
 
 ## Open-Source GitHub Projects
