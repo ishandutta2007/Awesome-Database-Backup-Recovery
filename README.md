@@ -1,7 +1,7 @@
 # Awesome-Database-Backup-Recovery
 # Awesome-Database-Backup-Recovery
 
-# Top Database Backup & Recovery Ecosystem
+## Top Database Backup & Recovery Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on Automated Database Backups, Point-in-Time Recovery (PITR), Disaster Recovery & Data Protection*  
